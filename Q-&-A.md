@@ -1,4 +1,10 @@
-## Q. Which core type should I use?
+### Q. What features make HELICS unique?
+
+A. There are several things about HELICS that are different from other co-simulation plaforms.  The first is support for a variety of communication mechanism for different platforms and purposes.  (ZMQ, MPI, IPC, TCP, etc)
+The second is a fully distributed time-coordination.  There is no central time keeper unless you set it up that way.
+Another is that it is designed with the idea of mixing continuous systems, with discrete event simulations.  Individual federates can support one or both modes.  Perhaps the most unique feature is the concept of filters.  Filters can intercept and alter discrete event messages,  dropping, delaying, or rerouting them through other federates.  This allows tremendous flexibility in allowing all simulations to interact with communication and network simulations, the full potential of such things is yet to be seen.
+
+### Q. Which core type should I use?
 
 A.  That depends on your requirement including platform, performance, and number of federates.   Here are some general guidelines.
 * Just getting started,  stick with the default of zmq
