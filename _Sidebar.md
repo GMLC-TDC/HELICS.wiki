@@ -1,9 +1,9 @@
-[Home](https://github.com/GMLC-TDC/HELICS-src)
+[Home](https://github.com/GMLC-TDC/HELICS)
 
-[Documentation](https://gmlc-tdc.github.io/HELICS-src/)
+[Documentation](https://helics.readthedocs.io/en/latest/)
 
-[User Guide](https://gmlc-tdc.github.io/HELICS-src/)
+[User Guide](https://helics.readthedocs.io/en/latest/user-guide/)
 
-[Doxygen](https://gmlc-tdc.github.io/HELICS-src/doxygen/)
+[Doxygen](https://helics.readthedocs.io/en/latest/doxygen/)
 
 [Web Page](http://www.helics.org)
